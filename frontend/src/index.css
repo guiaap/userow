@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+@import "tailwindcss";
+
+:root {
+
+  --color-bg: #0B1120;
+  --color-surface: #111B2E;
+  --color-surface-raised: #1A2740;
+  --color-border: #2A3A55;
+
+  --color-text: #E8EEF8;
+  --color-text-secondary: #A3B2C8;
+  --color-text-muted: #71819A;
+
+  --color-primary: #38BDF8;
+  --color-primary-hover: #0EA5E9;
+  --color-focus: #3B82F6;
+
+  --color-success: #34D399;
+  --color-warning: #FBBF24;
+  --color-danger: #F87171;
+
+  --font-sans: "Inter", sans-serif;
+  --container-page: 1800px;
+  
+}
