@@ -25,3 +25,11 @@
   --container-page: 1800px;
   
 }
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus {
+  -webkit-text-fill-color: var(--color-text);
+  box-shadow: 0 0 0 1000px #111b2e inset;
+  transition: background-color 9999s ease-out;
+}
